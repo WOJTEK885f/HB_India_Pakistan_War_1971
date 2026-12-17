@@ -3169,7 +3169,7 @@ areas{
 
   zCapD{
     type:t="Cylinder"
-    tm:m=[[100, 0, 0] [0, 500, 0] [0, 0, 100] [600, 0.00250244, -300]]
+    tm:m=[[100, 0, 0] [0, 500, 0] [0, 0, 100] [2300, 0.00244141, -1900]]
     objLayer:i=0
 
     props{}
@@ -3201,7 +3201,7 @@ areas{
 
   zSpawnBE{
     type:t="Cylinder"
-    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [3300, 0, -2300]]
+    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [3300, 0, -300]]
     objLayer:i=0
 
     props{}
@@ -3689,7 +3689,7 @@ areas{
 
   zSpawnBW{
     type:t="Cylinder"
-    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [2300, 0, 600]]
+    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [300, 0, 700]]
     objLayer:i=0
 
     props{}
@@ -3714,7 +3714,7 @@ objLayers{
   }
 
   layer{
-    enabled:b=yes
+    enabled:b=no
   }
 
   layer{
