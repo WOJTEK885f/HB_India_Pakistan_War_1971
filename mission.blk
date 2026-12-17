@@ -92,7 +92,7 @@ triggers{
   is_enabled:b=yes
 
   DebugSpawns{
-    is_enabled:b=no
+    is_enabled:b=yes
     comments:t=""
 
     props{
@@ -547,6 +547,23 @@ triggers{
 
       conditions{}
       actions{
+        missionMarkAsCaptureZone{
+          army:i=0
+          timeMultiplier:r=0.5
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapA"
+          iconIndex:i=1
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
         missionMarkAsCaptureZone{
           army:i=0
           timeMultiplier:r=0.5
@@ -2979,7 +2996,15 @@ areas{
 
   zCapC{
     type:t="Cylinder"
-    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [-226.718, 0, -2885.17]]
+    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [493.027, 0, -2379.1]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zCapA{
+    type:t="Cylinder"
+    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [-72.5202, 0.00244141, -488.151]]
     objLayer:i=0
 
     props{}
@@ -2987,15 +3012,7 @@ areas{
 
   zCapD{
     type:t="Cylinder"
-    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [4537.05, 0, -7955.86]]
-    objLayer:i=0
-
-    props{}
-  }
-
-  zCapE{
-    type:t="Cylinder"
-    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [3600, 0, -3650]]
+    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [2059, 0, -3729.52]]
     objLayer:i=0
 
     props{}
@@ -3035,7 +3052,7 @@ areas{
 
   zDebugSpawnA_01{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-4643.67, 256.488, -6333.09]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-1852.5, 256.488, -3299.76]]
     objLayer:i=0
 
     props{}
@@ -3043,7 +3060,7 @@ areas{
 
   zDebugSpawnA_02{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-3513.14, 256.488, -6333.09]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-2456.97, 256.488, -1238.13]]
     objLayer:i=0
 
     props{}
@@ -3051,7 +3068,7 @@ areas{
 
   zDebugSpawnA_03{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-2382.62, 256.488, -6333.09]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [551.993, 256.488, -2746.16]]
     objLayer:i=0
 
     props{}
@@ -3059,7 +3076,7 @@ areas{
 
   zDebugSpawnA_04{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-1252.09, 256.488, -6333.09]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [1897.06, 256.488, -3939.69]]
     objLayer:i=0
 
     props{}
@@ -3067,7 +3084,7 @@ areas{
 
   zDebugSpawnB_01{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-4643.67, 256.488, -6954.69]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [202.994, 256.489, -94.2837]]
     objLayer:i=0
 
     props{}
@@ -3075,7 +3092,7 @@ areas{
 
   zDebugSpawnB_02{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-3453.29, 256.488, -6954.69]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-1956.47, 256.484, -489.607]]
     objLayer:i=0
 
     props{}
@@ -3083,7 +3100,7 @@ areas{
 
   zDebugSpawnB_03{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-2262.91, 256.488, -6954.69]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [890.761, 256.49, -2107]]
     objLayer:i=0
 
     props{}
@@ -3091,7 +3108,15 @@ areas{
 
   zDebugSpawnB_04{
     type:t="Cylinder"
-    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-1072.52, 256.488, -6954.69]]
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [2304.59, 256.488, -3337.69]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zCapE{
+    type:t="Cylinder"
+    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [-1587.54, 0.00244141, -2968.43]]
     objLayer:i=0
 
     props{}
