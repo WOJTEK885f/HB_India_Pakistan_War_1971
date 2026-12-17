@@ -439,7 +439,7 @@ triggers{
         detectionArea:b=no
         killOutOfBattleArea:b=yes
         area:t="zAirArea"
-        newGridHorizontalCellCount:i=12
+        newGridHorizontalCellCount:i=25
       }
     }
 
@@ -3925,7 +3925,7 @@ areas{
 
   zAirArea{
     type:t="Box"
-    tm:m=[[-50000, 0, 0] [0, 20000, 0] [0, 0, -50000] [300, 0, -2300]]
+    tm:m=[[-100000, 0, 0] [0, 20000, 0] [0, 0, -100000] [300, 0, -2300]]
     objLayer:i=4
 
     props{}
