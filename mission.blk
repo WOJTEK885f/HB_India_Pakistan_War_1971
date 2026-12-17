@@ -3032,6 +3032,70 @@ areas{
 
     props{}
   }
+
+  zDebugSpawnA_01{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-4643.67, 256.488, -6333.09]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnA_02{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-3513.14, 256.488, -6333.09]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnA_03{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-2382.62, 256.488, -6333.09]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnA_04{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-1252.09, 256.488, -6333.09]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnB_01{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-4643.67, 256.488, -6954.69]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnB_02{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-3453.29, 256.488, -6954.69]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnB_03{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-2262.91, 256.488, -6954.69]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zDebugSpawnB_04{
+    type:t="Cylinder"
+    tm:m=[[145.448, 0, 0] [0, 149.311, 0] [0, 0, 145.448] [-1072.52, 256.488, -6954.69]]
+    objLayer:i=0
+
+    props{}
+  }
 }
 
 objLayers{
