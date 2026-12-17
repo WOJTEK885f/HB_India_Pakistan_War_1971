@@ -530,7 +530,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -540,7 +541,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -550,7 +552,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -560,7 +563,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -570,7 +574,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -580,7 +585,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -594,7 +600,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -604,7 +611,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -614,7 +622,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -624,7 +633,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -634,7 +644,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
 
@@ -644,7 +655,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="top_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=75
         scale:r=0.667
       }
     }
