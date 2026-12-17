@@ -664,6 +664,188 @@ triggers{
     else_actions{}
   }
 
+  SiatkaLabels{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ONE_BY_ONE"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      comment{
+        value:t="Column labels"
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_a.svg"
+        areaName:t="pGridColA"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_b.svg"
+        areaName:t="pGridColB"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_c.svg"
+        areaName:t="pGridColC"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_d.svg"
+        areaName:t="pGridColD"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_e.svg"
+        areaName:t="pGridColE"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_f.svg"
+        areaName:t="pGridColF"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#basezone_small_mark_no_bg_g.svg"
+        areaName:t="pGridColG"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      comment{
+        value:t="Row labels"
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_1.svg"
+        areaName:t="pGridRow1"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_2.svg"
+        areaName:t="pGridRow2"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_3.svg"
+        areaName:t="pGridRow3"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_4.svg"
+        areaName:t="pGridRow4"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_5.svg"
+        areaName:t="pGridRow5"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_6.svg"
+        areaName:t="pGridRow6"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+
+      missionShowMapIcon{
+        show:b=yes
+        team:t="Both"
+        iconName:t="ui/gameuiskin#sector_small_mark_no_bg_7.svg"
+        areaName:t="pGridRow7"
+        colorCode:t="White"
+        scale:r=1
+        scaleWithMap:b=no
+        opacity:i=255
+      }
+    }
+
+    else_actions{}
+  }
+
   LimitCzasu{
     is_enabled:b=yes
     comments:t=""
@@ -3675,6 +3857,118 @@ areas{
     type:t="Box"
     tm:m=[[-1000, 0, 0] [0, 350, 0] [0, 0, -1000] [3300, 0, -5300]]
     objLayer:i=4
+
+    props{}
+  }
+
+  pGridColA{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-2700, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridColB{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-1700, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridColC{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-700, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridColD{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [300, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridColE{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1300, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridColF{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2300, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridColG{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3300, 0, 1600]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow1{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, 700]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow2{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, -300]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow3{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, -1300]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow4{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, -2300]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow5{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, -3300]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow6{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, -4300]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  pGridRow7{
+    type:t="Point"
+    tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-3600, 0, -5300]]
+    objLayer:i=0
 
     props{}
   }
