@@ -92,7 +92,7 @@ triggers{
   is_enabled:b=yes
 
   DebugSpawns{
-    is_enabled:b=yes
+    is_enabled:b=no
     comments:t=""
 
     props{
@@ -437,6 +437,7 @@ triggers{
         detectionArea:b=no
         killOutOfBattleArea:b=yes
         area:t="zAirArea"
+        newGridHorizontalCellCount:i=25
       }
     }
 
@@ -3044,7 +3045,7 @@ areas{
 
   zAirArea{
     type:t="Box"
-    tm:m=[[-50000, 0, 0] [0, 15000, 0] [0, 0, -40000] [300, 0, -2300]]
+    tm:m=[[-50000, 0, 0] [0, 20000, 0] [0, 0, -50000] [300, 0, -2300]]
     objLayer:i=4
 
     props{}
