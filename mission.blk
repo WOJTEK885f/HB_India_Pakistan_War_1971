@@ -554,7 +554,7 @@ triggers{
           disableZone:b=no
           name_for_respawn_base:t=""
           target:t="zCapA"
-          iconIndex:i=1
+          iconIndex:i=0
           playAirfieldSound:b=no
           canCaptureByGM:b=yes
           onlyPlayersCanCapture:b=yes
@@ -2987,7 +2987,7 @@ units{
 }
 
 areas{
-  zCapB{
+  zCapA{
     type:t="Cylinder"
     tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [-1800, 0, -300]]
     objLayer:i=0
@@ -2995,7 +2995,7 @@ areas{
     props{}
   }
 
-  zCapC{
+  zCapB{
     type:t="Cylinder"
     tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [400, 0, -2400]]
     objLayer:i=0
@@ -3003,7 +3003,7 @@ areas{
     props{}
   }
 
-  zCapA{
+  zCapD{
     type:t="Cylinder"
     tm:m=[[100, 0, 0] [0, 500, 0] [0, 0, 100] [600, 0.00250244, -300]]
     objLayer:i=0
@@ -3011,7 +3011,7 @@ areas{
     props{}
   }
 
-  zCapD{
+  zCapC{
     type:t="Cylinder"
     tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [2000, 0, -3800]]
     objLayer:i=0
