@@ -437,7 +437,7 @@ triggers{
         detectionArea:b=no
         killOutOfBattleArea:b=yes
         area:t="zAirArea"
-        newGridHorizontalCellCount:i=25
+        newGridHorizontalCellCount:i=12
       }
     }
 
@@ -466,7 +466,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_left"
         areaToSide:t="top_right"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=25
       }
 
       missionShowMapLine{
@@ -475,7 +476,8 @@ triggers{
         show:b=yes
         areaFromSide:t="top_right"
         areaToSide:t="bottom_right"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=25
       }
 
       missionShowMapLine{
@@ -484,7 +486,8 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_right"
         areaToSide:t="bottom_left"
-        colorCode:t="Neutral"
+        colorCode:t="White"
+        transparency:i=25
       }
 
       missionShowMapLine{
@@ -493,7 +496,156 @@ triggers{
         show:b=yes
         areaFromSide:t="bottom_left"
         areaToSide:t="top_left"
+        colorCode:t="White"
+        transparency:i=25
+      }
+    }
+
+    else_actions{}
+  }
+
+  Siatka{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ONE_BY_ONE"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      comment{
+        value:t="Vertical"
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_01"
+        areaNameTo:t="zKwA_07"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
         colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwB_01"
+        areaNameTo:t="zKwB_07"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwC_01"
+        areaNameTo:t="zKwC_07"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwD_01"
+        areaNameTo:t="zKwD_07"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwE_01"
+        areaNameTo:t="zKwE_07"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwF_01"
+        areaNameTo:t="zKwF_07"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      comment{
+        value:t="Horizontal"
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_01"
+        areaNameTo:t="zKwG_01"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_02"
+        areaNameTo:t="zKwG_02"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_03"
+        areaNameTo:t="zKwG_03"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_04"
+        areaNameTo:t="zKwG_04"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_05"
+        areaNameTo:t="zKwG_05"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zKwA_06"
+        areaNameTo:t="zKwG_06"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+        scale:r=0.667
       }
     }
 
@@ -3550,7 +3702,7 @@ objLayers{
   }
 
   layer{
-    enabled:b=no
+    enabled:b=yes
   }
 
   layer{
