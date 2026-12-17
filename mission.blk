@@ -80,7 +80,7 @@ mission_settings{
     environment:t="Day"
     weather:t="good"
     locName:t="[7BOW] India-Pakistan War 1971"
-    scoreLimit:i=225000
+    scoreLimit:i=2700
     deathPenaltyMul:r=0.1
     ctaCaptureZoneEqualPenaltyMul:r=0
     ctaCaptureZoneDiffPenaltyExp:r=0
@@ -94,7 +94,7 @@ triggers{
   is_enabled:b=yes
 
   DebugSpawns{
-    is_enabled:b=no
+    is_enabled:b=yes
     comments:t=""
 
     props{
@@ -848,6 +848,462 @@ triggers{
     else_actions{}
   }
 
+  Przewaga{
+    isCategory:b=yes
+    is_enabled:b=yes
+
+    CZ_Check{
+      is_enabled:b=yes
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=yes
+      }
+      events{
+        periodicEvent{
+          time:r=5
+        }
+      }
+      conditions{}
+      actions{
+        varSetInt{
+          value:i=0
+          var:t="cnt_a"
+        }
+        varSetInt{
+          value:i=0
+          var:t="cnt_b"
+        }
+        triggerActivate{
+          target:t="CZ_CountA_A"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountA_B"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountA_C"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountA_D"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountA_E"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountB_A"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountB_B"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountB_C"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountB_D"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_CountB_E"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_A_Leads"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+        triggerActivate{
+          target:t="CZ_B_Leads"
+          activate_type:t="checkConidtions"
+          check_trigger_status:b=no
+          after_activation:t="disable"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountA_A{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapA"
+          army:i=1
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_a"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountA_B{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapB"
+          army:i=1
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_a"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountA_C{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapC"
+          army:i=1
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_a"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountA_D{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapD"
+          army:i=1
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_a"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountA_E{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapE"
+          army:i=1
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_a"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountB_A{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapA"
+          army:i=2
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_b"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountB_B{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapB"
+          army:i=2
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_b"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountB_C{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapC"
+          army:i=2
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_b"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountB_D{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapD"
+          army:i=2
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_b"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_CountB_E{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapE"
+          army:i=2
+        }
+      }
+      actions{
+        varModify{
+          operator:t="add"
+          value:r=1
+          var:t="cnt_b"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_A_Leads{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        varCompareInt{
+          var_value:t="cnt_a"
+          value:i=0
+          comparasion_func:t="more"
+          var_value_other:t="cnt_b"
+        }
+      }
+      actions{
+        gameMPChangeScore{
+          value:i=-5
+          valueSystem:t="amount"
+          team:t="B"
+        }
+      }
+      else_actions{}
+    }
+
+    CZ_B_Leads{
+      is_enabled:b=no
+      comments:t=""
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+      events{
+        periodicEvent{
+          time:r=9999
+        }
+      }
+      conditions{
+        varCompareInt{
+          var_value:t="cnt_b"
+          value:i=0
+          comparasion_func:t="more"
+          var_value_other:t="cnt_a"
+        }
+      }
+      actions{
+        gameMPChangeScore{
+          value:i=-5
+          valueSystem:t="amount"
+          team:t="A"
+        }
+      }
+      else_actions{}
+    }
+  }
+
   LimitCzasu{
     is_enabled:b=yes
     comments:t=""
@@ -904,7 +1360,7 @@ triggers{
         onlyPlayersCanCapture:b=yes
         zoneType:t="capture"
         silent_mode:b=yes
-        captureNoPenalty:b=no
+        captureNoPenalty:b=yes
 
         zoneDefenders{}
       }
@@ -921,7 +1377,7 @@ triggers{
         onlyPlayersCanCapture:b=yes
         zoneType:t="capture"
         silent_mode:b=yes
-        captureNoPenalty:b=no
+        captureNoPenalty:b=yes
 
         zoneDefenders{}
       }
@@ -938,7 +1394,7 @@ triggers{
         onlyPlayersCanCapture:b=yes
         zoneType:t="capture"
         silent_mode:b=yes
-        captureNoPenalty:b=no
+        captureNoPenalty:b=yes
 
         zoneDefenders{}
       }
@@ -955,7 +1411,7 @@ triggers{
         onlyPlayersCanCapture:b=yes
         zoneType:t="capture"
         silent_mode:b=yes
-        captureNoPenalty:b=no
+        captureNoPenalty:b=yes
 
         zoneDefenders{}
       }
@@ -972,7 +1428,7 @@ triggers{
         onlyPlayersCanCapture:b=yes
         zoneType:t="capture"
         silent_mode:b=yes
-        captureNoPenalty:b=no
+        captureNoPenalty:b=yes
 
         zoneDefenders{}
       }
@@ -992,7 +1448,10 @@ mission_objectives{
   is_enabled:b=yes
 }
 
-variables{}
+variables{
+  cnt_a:i=0
+  cnt_b:i=0
+}
 dialogs{}
 airfields{}
 effects{}
