@@ -2474,6 +2474,30 @@ areas{
 
     props{}
   }
+
+  zSpawnAW{
+    type:t="Cylinder"
+    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [-3652.36, 0, -5522.7]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zSpawnBE{
+    type:t="Cylinder"
+    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [4481.39, 0, 699.323]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zAirArea{
+    type:t="Box"
+    tm:m=[[-50000, 0, 0] [0, 15000, 0] [0, 0, -40000] [300, 0, -2300]]
+    objLayer:i=0
+
+    props{}
+  }
 }
 
 objLayers{
