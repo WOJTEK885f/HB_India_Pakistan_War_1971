@@ -90,6 +90,1185 @@ imports{}
 triggers{
   isCategory:b=yes
   is_enabled:b=yes
+
+  DebugLines{
+    is_enabled:b=no
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ALL"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      missionShowMapLine{
+        areaNameFrom:t="zCornerSW"
+        areaNameTo:t="zCornerNW"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zCornerNW"
+        areaNameTo:t="zCornerNE"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zCornerNE"
+        areaNameTo:t="zCornerSE"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zCornerSE"
+        areaNameTo:t="zCornerSW"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zAccCorderSW"
+        areaNameTo:t="zAccCornerNW"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zAccCornerNW"
+        areaNameTo:t="zAccCornerNE"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zAccCornerNE"
+        areaNameTo:t="zAccCornerSE"
+        show:b=yes
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zAccCornerSE"
+        areaNameTo:t="zAccCorderSW"
+        show:b=yes
+      }
+    }
+
+    else_actions{}
+  }
+
+  DebugSpawns{
+    is_enabled:b=no
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ALL"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnA_01"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnA_02"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnB_01"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnB_02"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnA_03"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnB_03"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnB_04"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="DebugSpawn"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zDebugSpawnA_04"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+    }
+
+    else_actions{}
+  }
+
+  Spawny{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ALL"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      missionMarkAsRespawnPoint{
+        loc_name:t="Soviet Camp"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zSpawnAW"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      __missionMarkAsRespawnPoint{
+        loc_name:t="West Camp"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zSpawnAW"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="German Camp"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zSpawnBE"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+          type_heavy_tank:b=no
+        }
+      }
+
+      __missionMarkAsRespawnPoint{
+        loc_name:t="East Camp"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zSpawnBE"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionBattleArea{
+        air:b=yes
+        ground:b=no
+        mapArea:b=no
+        airMapArea:b=yes
+        killArea:b=no
+        detectionArea:b=no
+        killOutOfBattleArea:b=yes
+        area:t="zAirArea"
+      }
+    }
+
+    else_actions{}
+  }
+
+  Lotniska{
+    is_enabled:b=no
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ALL"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      addAirfield{
+        runwayStart:t="AF2p"
+        runwayEnd:t="AF2k"
+        runwayWidth:r=10
+        army:i=2
+        spawnPoint:t="AF2s1"
+        spawnPoint:t="AF2s2"
+        spawnPoint:t="AF2s3"
+        spawnPoint:t="AF2s4"
+        spawnPoint:t="AF2s5"
+        spawnPoint:t="AF2s6"
+        spawnPoint:t="AF2s7"
+        spawnPoint:t="AF2s8"
+        spawnPoint:t="AF2s9"
+        visibleOnHud:b=no
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="German Airfield"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="AF2p"
+        team:t="B"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=yes
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          air:b=yes
+        }
+      }
+
+      addAirfield{
+        runwayStart:t="AF1p"
+        runwayEnd:t="AF1k"
+        runwayWidth:r=10
+        army:i=1
+        spawnPoint:t="AF1s1"
+        spawnPoint:t="AF1s2"
+        spawnPoint:t="AF1s3"
+        spawnPoint:t="AF1s4"
+        spawnPoint:t="AF1s5"
+        spawnPoint:t="AF1s6"
+        spawnPoint:t="AF1s7"
+        spawnPoint:t="AF1s8"
+        spawnPoint:t="AF1s9"
+        visibleOnHud:b=no
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="Soviet Airfield"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="AF1p"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=yes
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          air:b=yes
+        }
+      }
+    }
+
+    else_actions{}
+  }
+
+  Linie{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ALL"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      missionShowMapLine{
+        areaNameFrom:t="zGroundArea"
+        areaNameTo:t="zGroundArea"
+        show:b=yes
+        areaFromSide:t="top_left"
+        areaToSide:t="top_right"
+        colorCode:t="Neutral"
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zGroundArea"
+        areaNameTo:t="zGroundArea"
+        show:b=yes
+        areaFromSide:t="top_right"
+        areaToSide:t="bottom_right"
+        colorCode:t="Neutral"
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zGroundArea"
+        areaNameTo:t="zGroundArea"
+        show:b=yes
+        areaFromSide:t="bottom_right"
+        areaToSide:t="bottom_left"
+        colorCode:t="Neutral"
+      }
+
+      missionShowMapLine{
+        areaNameFrom:t="zGroundArea"
+        areaNameTo:t="zGroundArea"
+        show:b=yes
+        areaFromSide:t="bottom_left"
+        areaToSide:t="top_left"
+        colorCode:t="Neutral"
+      }
+    }
+
+    else_actions{}
+  }
+
+  LimitCzasu{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ONE_BY_ONE"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      wait{
+        time:r=9000
+      }
+
+      missionFailed{
+        team:t="A"
+      }
+    }
+
+    else_actions{}
+  }
+
+  LimitSpawnow{
+    isCategory:b=yes
+    is_enabled:b=yes
+
+    Delay{
+      is_enabled:b=no
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+
+      events{
+        initMission{}
+      }
+
+      conditions{}
+      actions{
+        wait{
+          time:r=600
+        }
+
+        missionMarkAsRespawnPoint{
+          loc_name:t="German Camp (Tiger)"
+          spawnEffect:b=no
+          radius:r=-1
+          target:t="zSpawnBW_Hvy"
+          team:t="B"
+          isStrictSpawn:b=no
+          resetStrictSpawnIndex:b=no
+          isAirfield:b=no
+          isUnit:b=no
+          forceCreate:b=no
+          useExisting:b=no
+          ignoreTeamsOnReuse:b=no
+          isIndividual:b=no
+          onlyOnePlayerPerSpawnPoint:b=no
+          removeAreas:b=no
+          replaceAreas:b=no
+          canSpawnOnNeutral:b=no
+          showOnMap:b=yes
+
+          tags{
+            tank:b=yes
+            type_heavy_tank:b=yes
+            type_medium_tank:b=no
+            type_light_tank:b=no
+            type_tank_destroyer:b=no
+            type_spaa:b=no
+            artillery:b=no
+            aaa:b=no
+          }
+        }
+      }
+
+      else_actions{}
+    }
+  }
+
+  Punkty{
+    isCategory:b=yes
+    is_enabled:b=yes
+
+    Poczatkowe{
+      is_enabled:b=yes
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+
+      events{
+        initMission{}
+      }
+
+      conditions{}
+      actions{
+        missionMarkAsCaptureZone{
+          army:i=0
+          timeMultiplier:r=0.5
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapB"
+          iconIndex:i=1
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        missionMarkAsCaptureZone{
+          army:i=0
+          timeMultiplier:r=0.5
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapC"
+          iconIndex:i=2
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        missionMarkAsCaptureZone{
+          army:i=0
+          timeMultiplier:r=0.5
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapD"
+          iconIndex:i=3
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        missionMarkAsCaptureZone{
+          army:i=0
+          timeMultiplier:r=0.5
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapE"
+          iconIndex:i=4
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+      }
+
+      else_actions{}
+    }
+
+    SprBaseA{
+      is_enabled:b=yes
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+
+      events{
+        periodicEvent{
+          time:r=1
+        }
+      }
+
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapB"
+          army:i=2
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapC"
+          army:i=2
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapD"
+          army:i=2
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapE"
+          army:i=2
+        }
+      }
+
+      actions{
+        missionMarkAsWaypoint{
+          visible:b=no
+          primary:b=no
+          oriented:b=no
+          ignoreDifficulty:b=no
+          scale:r=1
+          target:t="zCapBaseA"
+          team:t="A"
+        }
+
+        missionMarkAsCaptureZone{
+          army:i=1
+          timeMultiplier:r=6
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapBaseA"
+          iconIndex:i=0
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        __missionMarkAsRespawnPoint{
+          loc_name:t="North Spawn"
+          spawnEffect:b=no
+          radius:r=-1
+          target:t="zSpawnAW"
+          team:t="A"
+          isStrictSpawn:b=no
+          resetStrictSpawnIndex:b=no
+          isAirfield:b=no
+          isUnit:b=no
+          forceCreate:b=no
+          useExisting:b=no
+          ignoreTeamsOnReuse:b=no
+          isIndividual:b=no
+          onlyOnePlayerPerSpawnPoint:b=no
+          removeAreas:b=no
+          replaceAreas:b=no
+          canSpawnOnNeutral:b=no
+          showOnMap:b=no
+          disableAfter:i=0
+
+          tags{
+            tank:b=yes
+          }
+        }
+      }
+
+      else_actions{}
+    }
+
+    SprBaseRem{
+      is_enabled:b=yes
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ANY"
+        enableAfterComplete:b=yes
+      }
+
+      events{
+        periodicEvent{
+          time:r=1
+        }
+      }
+
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapB"
+          army:i=0
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapC"
+          army:i=0
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapD"
+          army:i=0
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapE"
+          army:i=0
+        }
+      }
+
+      actions{
+        missionMarkAsCaptureZone{
+          army:i=1
+          timeMultiplier:r=6
+          disableZone:b=yes
+          name_for_respawn_base:t=""
+          target:t="zCapBaseA"
+          iconIndex:i=0
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        missionMarkAsCaptureZone{
+          army:i=2
+          timeMultiplier:r=6
+          disableZone:b=yes
+          name_for_respawn_base:t=""
+          target:t="zCapBaseB"
+          iconIndex:i=5
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        __missionMarkAsRespawnPoint{
+          loc_name:t="North Spawn"
+          spawnEffect:b=no
+          radius:r=-1
+          target:t="zSpawnAW"
+          team:t="A"
+          isStrictSpawn:b=no
+          resetStrictSpawnIndex:b=no
+          isAirfield:b=no
+          isUnit:b=no
+          forceCreate:b=no
+          useExisting:b=no
+          ignoreTeamsOnReuse:b=no
+          isIndividual:b=no
+          onlyOnePlayerPerSpawnPoint:b=no
+          removeAreas:b=no
+          replaceAreas:b=no
+          canSpawnOnNeutral:b=no
+          showOnMap:b=yes
+
+          tags{
+            tank:b=yes
+          }
+        }
+
+        __missionMarkAsRespawnPoint{
+          loc_name:t="North Spawn"
+          spawnEffect:b=no
+          radius:r=-1
+          target:t="zSpawnBW"
+          team:t="B"
+          isStrictSpawn:b=no
+          resetStrictSpawnIndex:b=no
+          isAirfield:b=no
+          isUnit:b=no
+          forceCreate:b=no
+          useExisting:b=no
+          ignoreTeamsOnReuse:b=no
+          isIndividual:b=no
+          onlyOnePlayerPerSpawnPoint:b=no
+          removeAreas:b=no
+          replaceAreas:b=no
+          canSpawnOnNeutral:b=no
+          showOnMap:b=yes
+
+          tags{
+            tank:b=yes
+          }
+        }
+
+        triggerEnable{
+          target:t="SprBaseA"
+          target:t="SprBaseB"
+        }
+
+        missionMarkAsWaypoint{
+          visible:b=yes
+          primary:b=no
+          oriented:b=no
+          ignoreDifficulty:b=no
+          scale:r=1
+          target:t="zCapBaseB"
+          team:t="B"
+        }
+
+        missionMarkAsWaypoint{
+          visible:b=yes
+          primary:b=no
+          oriented:b=no
+          ignoreDifficulty:b=no
+          scale:r=1
+          target:t="zCapBaseA"
+          team:t="A"
+        }
+      }
+
+      else_actions{}
+    }
+
+    SprBaseB{
+      is_enabled:b=yes
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=no
+      }
+
+      events{
+        periodicEvent{
+          time:r=1
+        }
+      }
+
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapB"
+          army:i=1
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapC"
+          army:i=1
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapD"
+          army:i=1
+        }
+
+        missionIsZoneCaptured{
+          target:t="zCapE"
+          army:i=1
+        }
+      }
+
+      actions{
+        missionMarkAsWaypoint{
+          visible:b=no
+          primary:b=no
+          oriented:b=no
+          ignoreDifficulty:b=no
+          scale:r=1
+          target:t="zCapBaseB"
+          team:t="B"
+        }
+
+        missionMarkAsCaptureZone{
+          army:i=2
+          timeMultiplier:r=6
+          disableZone:b=no
+          name_for_respawn_base:t=""
+          target:t="zCapBaseB"
+          iconIndex:i=5
+          playAirfieldSound:b=no
+          canCaptureByGM:b=yes
+          onlyPlayersCanCapture:b=yes
+          zoneType:t="capture"
+          silent_mode:b=yes
+          captureNoPenalty:b=yes
+
+          zoneDefenders{}
+        }
+
+        __missionMarkAsRespawnPoint{
+          loc_name:t="North Spawn"
+          spawnEffect:b=no
+          radius:r=-1
+          target:t="zSpawnBE"
+          team:t="B"
+          isStrictSpawn:b=no
+          resetStrictSpawnIndex:b=no
+          isAirfield:b=no
+          isUnit:b=no
+          forceCreate:b=no
+          useExisting:b=no
+          ignoreTeamsOnReuse:b=no
+          isIndividual:b=no
+          onlyOnePlayerPerSpawnPoint:b=no
+          removeAreas:b=no
+          replaceAreas:b=no
+          canSpawnOnNeutral:b=no
+          showOnMap:b=no
+          disableAfter:i=0
+
+          tags{
+            tank:b=yes
+          }
+        }
+      }
+
+      else_actions{}
+    }
+  }
+
+  Win{
+    isCategory:b=yes
+    is_enabled:b=yes
+
+    UtrataA{
+      is_enabled:b=yes
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=yes
+      }
+
+      events{
+        periodicEvent{
+          time:r=1
+        }
+      }
+
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapBaseA"
+          army:i=2
+        }
+      }
+
+      actions{
+        gameMPChangeScore{
+          value:i=-10
+          valueSystem:t="percentage"
+          team:t="A"
+        }
+      }
+
+      else_actions{}
+    }
+
+    UtrataB{
+      is_enabled:b=yes
+      comments:t=""
+
+      props{
+        actionsType:t="PERFORM_ONE_BY_ONE"
+        conditionsType:t="ALL"
+        enableAfterComplete:b=yes
+      }
+
+      events{
+        periodicEvent{
+          time:r=1
+        }
+      }
+
+      conditions{
+        missionIsZoneCaptured{
+          target:t="zCapBaseB"
+          army:i=1
+        }
+      }
+
+      actions{
+        gameMPChangeScore{
+          value:i=-10
+          valueSystem:t="percentage"
+          team:t="B"
+        }
+      }
+
+      else_actions{}
+    }
+  }
 }
 
 mission_objectives{
