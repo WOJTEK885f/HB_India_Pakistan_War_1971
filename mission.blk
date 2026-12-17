@@ -82,6 +82,8 @@ mission_settings{
     locName:t="[7BOW] India-Pakistan War 1971"
     scoreLimit:i=20000
     deathPenaltyMul:r=0.1
+    ctaCaptureZoneEqualPenaltyMul:r=0
+    ctaCaptureZoneDiffPenaltyExp:r=0
     showTacticalMapCellSize:b=yes
   }
 }
@@ -875,113 +877,108 @@ triggers{
   }
 
   Punkty{
-    isCategory:b=yes
     is_enabled:b=yes
+    comments:t=""
 
-    Poczatkowe{
-      is_enabled:b=yes
-      comments:t=""
-
-      props{
-        actionsType:t="PERFORM_ONE_BY_ONE"
-        conditionsType:t="ALL"
-        enableAfterComplete:b=no
-      }
-
-      events{
-        initMission{}
-      }
-
-      conditions{}
-      actions{
-        missionMarkAsCaptureZone{
-          army:i=0
-          timeMultiplier:r=0.5
-          disableZone:b=no
-          name_for_respawn_base:t=""
-          target:t="zCapA"
-          iconIndex:i=0
-          playAirfieldSound:b=no
-          canCaptureByGM:b=yes
-          onlyPlayersCanCapture:b=yes
-          zoneType:t="capture"
-          silent_mode:b=yes
-          captureNoPenalty:b=yes
-
-          zoneDefenders{}
-        }
-
-        missionMarkAsCaptureZone{
-          army:i=0
-          timeMultiplier:r=0.5
-          disableZone:b=no
-          name_for_respawn_base:t=""
-          target:t="zCapB"
-          iconIndex:i=1
-          playAirfieldSound:b=no
-          canCaptureByGM:b=yes
-          onlyPlayersCanCapture:b=yes
-          zoneType:t="capture"
-          silent_mode:b=yes
-          captureNoPenalty:b=yes
-
-          zoneDefenders{}
-        }
-
-        missionMarkAsCaptureZone{
-          army:i=0
-          timeMultiplier:r=0.5
-          disableZone:b=no
-          name_for_respawn_base:t=""
-          target:t="zCapC"
-          iconIndex:i=2
-          playAirfieldSound:b=no
-          canCaptureByGM:b=yes
-          onlyPlayersCanCapture:b=yes
-          zoneType:t="capture"
-          silent_mode:b=yes
-          captureNoPenalty:b=yes
-
-          zoneDefenders{}
-        }
-
-        missionMarkAsCaptureZone{
-          army:i=0
-          timeMultiplier:r=0.5
-          disableZone:b=no
-          name_for_respawn_base:t=""
-          target:t="zCapD"
-          iconIndex:i=3
-          playAirfieldSound:b=no
-          canCaptureByGM:b=yes
-          onlyPlayersCanCapture:b=yes
-          zoneType:t="capture"
-          silent_mode:b=yes
-          captureNoPenalty:b=yes
-
-          zoneDefenders{}
-        }
-
-        missionMarkAsCaptureZone{
-          army:i=0
-          timeMultiplier:r=0.5
-          disableZone:b=no
-          name_for_respawn_base:t=""
-          target:t="zCapE"
-          iconIndex:i=4
-          playAirfieldSound:b=no
-          canCaptureByGM:b=yes
-          onlyPlayersCanCapture:b=yes
-          zoneType:t="capture"
-          silent_mode:b=yes
-          captureNoPenalty:b=yes
-
-          zoneDefenders{}
-        }
-      }
-
-      else_actions{}
+    props{
+      actionsType:t="PERFORM_ONE_BY_ONE"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
     }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      missionMarkAsCaptureZone{
+        army:i=0
+        timeMultiplier:r=2
+        disableZone:b=no
+        name_for_respawn_base:t=""
+        target:t="zCapA"
+        iconIndex:i=0
+        playAirfieldSound:b=no
+        canCaptureByGM:b=yes
+        onlyPlayersCanCapture:b=yes
+        zoneType:t="capture"
+        silent_mode:b=yes
+        captureNoPenalty:b=yes
+
+        zoneDefenders{}
+      }
+
+      missionMarkAsCaptureZone{
+        army:i=0
+        timeMultiplier:r=2
+        disableZone:b=no
+        name_for_respawn_base:t=""
+        target:t="zCapB"
+        iconIndex:i=1
+        playAirfieldSound:b=no
+        canCaptureByGM:b=yes
+        onlyPlayersCanCapture:b=yes
+        zoneType:t="capture"
+        silent_mode:b=yes
+        captureNoPenalty:b=yes
+
+        zoneDefenders{}
+      }
+
+      missionMarkAsCaptureZone{
+        army:i=0
+        timeMultiplier:r=2
+        disableZone:b=no
+        name_for_respawn_base:t=""
+        target:t="zCapC"
+        iconIndex:i=2
+        playAirfieldSound:b=no
+        canCaptureByGM:b=yes
+        onlyPlayersCanCapture:b=yes
+        zoneType:t="capture"
+        silent_mode:b=yes
+        captureNoPenalty:b=yes
+
+        zoneDefenders{}
+      }
+
+      missionMarkAsCaptureZone{
+        army:i=0
+        timeMultiplier:r=2
+        disableZone:b=no
+        name_for_respawn_base:t=""
+        target:t="zCapD"
+        iconIndex:i=3
+        playAirfieldSound:b=no
+        canCaptureByGM:b=yes
+        onlyPlayersCanCapture:b=yes
+        zoneType:t="capture"
+        silent_mode:b=yes
+        captureNoPenalty:b=yes
+
+        zoneDefenders{}
+      }
+
+      missionMarkAsCaptureZone{
+        army:i=0
+        timeMultiplier:r=2
+        disableZone:b=no
+        name_for_respawn_base:t=""
+        target:t="zCapE"
+        iconIndex:i=4
+        playAirfieldSound:b=no
+        canCaptureByGM:b=yes
+        onlyPlayersCanCapture:b=yes
+        zoneType:t="capture"
+        silent_mode:b=yes
+        captureNoPenalty:b=yes
+
+        zoneDefenders{}
+      }
+    }
+
+    else_actions{}
   }
 
   Win{
