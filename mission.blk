@@ -75,10 +75,14 @@ mission_settings{
   }
 
   mission{
-    type:t="singleMission"
-    level:t="levels/water.bin"
+    type:t="event"
+    level:t="levels/air_israel.bin"
     environment:t="Day"
     weather:t="good"
+    locName:t="[7BOW] India-Pakistan War 1971"
+    scoreLimit:i=20000
+    deathPenaltyMul:r=0.1
+    showTacticalMapCellSize:b=yes
   }
 }
 
