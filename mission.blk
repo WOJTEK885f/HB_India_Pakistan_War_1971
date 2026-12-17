@@ -328,32 +328,7 @@ triggers{
     conditions{}
     actions{
       missionMarkAsRespawnPoint{
-        loc_name:t="Soviet Camp"
-        spawnEffect:b=no
-        radius:r=-1
-        target:t="zSpawnAW"
-        team:t="A"
-        isStrictSpawn:b=no
-        resetStrictSpawnIndex:b=no
-        isAirfield:b=no
-        isUnit:b=no
-        forceCreate:b=no
-        useExisting:b=no
-        ignoreTeamsOnReuse:b=no
-        isIndividual:b=no
-        onlyOnePlayerPerSpawnPoint:b=no
-        removeAreas:b=no
-        replaceAreas:b=no
-        canSpawnOnNeutral:b=no
-        showOnMap:b=yes
-
-        tags{
-          tank:b=yes
-        }
-      }
-
-      __missionMarkAsRespawnPoint{
-        loc_name:t="West Camp"
+        loc_name:t="Indian FOB West"
         spawnEffect:b=no
         radius:r=-1
         target:t="zSpawnAW"
@@ -378,7 +353,32 @@ triggers{
       }
 
       missionMarkAsRespawnPoint{
-        loc_name:t="German Camp"
+        loc_name:t="Indian FOB East"
+        spawnEffect:b=no
+        radius:r=-1
+        target:t="zSpawnAE"
+        team:t="A"
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=no
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+
+        tags{
+          tank:b=yes
+        }
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="Pakistani FOB South"
         spawnEffect:b=no
         radius:r=-1
         target:t="zSpawnBE"
@@ -403,11 +403,11 @@ triggers{
         }
       }
 
-      __missionMarkAsRespawnPoint{
-        loc_name:t="East Camp"
+      missionMarkAsRespawnPoint{
+        loc_name:t="Pakistani FOB North"
         spawnEffect:b=no
         radius:r=-1
-        target:t="zSpawnBE"
+        target:t="zSpawnBW"
         team:t="B"
         isStrictSpawn:b=no
         resetStrictSpawnIndex:b=no
@@ -2988,7 +2988,7 @@ units{
 areas{
   zCapB{
     type:t="Cylinder"
-    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [-2050, 0, -1000]]
+    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [-1800, 0, -300]]
     objLayer:i=0
 
     props{}
@@ -2996,7 +2996,7 @@ areas{
 
   zCapC{
     type:t="Cylinder"
-    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [493.027, 0, -2379.1]]
+    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [400, 0, -2400]]
     objLayer:i=0
 
     props{}
@@ -3004,7 +3004,7 @@ areas{
 
   zCapA{
     type:t="Cylinder"
-    tm:m=[[100, 0, 0] [0, 500, 0] [0, 0, 100] [138.895, 0.00244141, -355.477]]
+    tm:m=[[100, 0, 0] [0, 500, 0] [0, 0, 100] [600, 0.00250244, -300]]
     objLayer:i=0
 
     props{}
@@ -3012,7 +3012,7 @@ areas{
 
   zCapD{
     type:t="Cylinder"
-    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [2059, 0, -3729.52]]
+    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [2000, 0, -3800]]
     objLayer:i=0
 
     props{}
@@ -3026,9 +3026,9 @@ areas{
     props{}
   }
 
-  zSpawnAW{
+  zSpawnAE{
     type:t="Cylinder"
-    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [-1687.9, 0, -5370.73]]
+    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [300, 0, -5300]]
     objLayer:i=0
 
     props{}
@@ -3036,7 +3036,7 @@ areas{
 
   zSpawnBE{
     type:t="Cylinder"
-    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [2869.37, 0, 177.085]]
+    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [3300, 0, -2300]]
     objLayer:i=0
 
     props{}
@@ -3510,6 +3510,22 @@ areas{
     type:t="Box"
     tm:m=[[-1000, 0, 0] [0, 350, 0] [0, 0, -1000] [3300, 0, -5300]]
     objLayer:i=4
+
+    props{}
+  }
+
+  zSpawnAW{
+    type:t="Cylinder"
+    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [-2700, 0, -4300]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  zSpawnBW{
+    type:t="Cylinder"
+    tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [2300, 0, 600]]
+    objLayer:i=0
 
     props{}
   }
