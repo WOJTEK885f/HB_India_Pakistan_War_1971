@@ -101,7 +101,7 @@ units{
   tankModels{
     name:t="slotA_01"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [0, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -135,7 +135,7 @@ units{
   tankModels{
     name:t="slotA_02"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [100, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -169,7 +169,7 @@ units{
   tankModels{
     name:t="slotA_03"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [200, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -203,7 +203,7 @@ units{
   tankModels{
     name:t="slotA_04"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [300, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -237,7 +237,7 @@ units{
   tankModels{
     name:t="slotA_05"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [400, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -271,7 +271,7 @@ units{
   tankModels{
     name:t="slotA_06"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [500, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -305,7 +305,7 @@ units{
   tankModels{
     name:t="slotA_07"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [600, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -339,7 +339,7 @@ units{
   tankModels{
     name:t="slotA_08"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [700, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -373,7 +373,7 @@ units{
   tankModels{
     name:t="slotA_09"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [800, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -407,7 +407,7 @@ units{
   tankModels{
     name:t="slotA_10"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [900, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -441,7 +441,7 @@ units{
   tankModels{
     name:t="slotA_11"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1000, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -475,7 +475,7 @@ units{
   tankModels{
     name:t="slotA_12"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1100, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -509,7 +509,7 @@ units{
   tankModels{
     name:t="slotA_13"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1200, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -543,7 +543,7 @@ units{
   tankModels{
     name:t="slotA_14"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1300, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -577,7 +577,7 @@ units{
   tankModels{
     name:t="slotA_15"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1400, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -611,7 +611,7 @@ units{
   tankModels{
     name:t="slotA_16"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1500, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -645,7 +645,7 @@ units{
   tankModels{
     name:t="slotA_17"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1600, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -679,7 +679,7 @@ units{
   tankModels{
     name:t="slotA_18"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1700, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -713,7 +713,7 @@ units{
   tankModels{
     name:t="slotA_19"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1800, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -747,7 +747,7 @@ units{
   tankModels{
     name:t="slotA_20"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1900, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -781,7 +781,7 @@ units{
   tankModels{
     name:t="slotA_21"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2000, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -815,7 +815,7 @@ units{
   tankModels{
     name:t="slotA_22"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2100, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -849,7 +849,7 @@ units{
   tankModels{
     name:t="slotA_23"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2200, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -883,7 +883,7 @@ units{
   tankModels{
     name:t="slotA_24"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2300, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -917,7 +917,7 @@ units{
   tankModels{
     name:t="slotA_25"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2400, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -951,7 +951,7 @@ units{
   tankModels{
     name:t="slotA_26"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2500, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -985,7 +985,7 @@ units{
   tankModels{
     name:t="slotA_27"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2600, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1019,7 +1019,7 @@ units{
   tankModels{
     name:t="slotA_28"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2700, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1053,7 +1053,7 @@ units{
   tankModels{
     name:t="slotA_29"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2800, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1087,7 +1087,7 @@ units{
   tankModels{
     name:t="slotA_30"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2900, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1121,7 +1121,7 @@ units{
   tankModels{
     name:t="slotA_31"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3000, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1155,7 +1155,7 @@ units{
   tankModels{
     name:t="slotA_32"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3100, 100, 2500]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1189,7 +1189,7 @@ units{
   tankModels{
     name:t="slotB_01"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [0, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1223,7 +1223,7 @@ units{
   tankModels{
     name:t="slotB_02"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [100, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1257,7 +1257,7 @@ units{
   tankModels{
     name:t="slotB_03"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [200, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1291,7 +1291,7 @@ units{
   tankModels{
     name:t="slotB_04"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [300, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1325,7 +1325,7 @@ units{
   tankModels{
     name:t="slotB_05"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [400, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1359,7 +1359,7 @@ units{
   tankModels{
     name:t="slotB_06"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [500, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1393,7 +1393,7 @@ units{
   tankModels{
     name:t="slotB_07"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [600, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1427,7 +1427,7 @@ units{
   tankModels{
     name:t="slotB_08"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [700, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1461,7 +1461,7 @@ units{
   tankModels{
     name:t="slotB_09"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [800, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1495,7 +1495,7 @@ units{
   tankModels{
     name:t="slotB_10"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [900, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1529,7 +1529,7 @@ units{
   tankModels{
     name:t="slotB_11"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1000, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1563,7 +1563,7 @@ units{
   tankModels{
     name:t="slotB_12"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1100, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1597,7 +1597,7 @@ units{
   tankModels{
     name:t="slotB_13"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1200, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1631,7 +1631,7 @@ units{
   tankModels{
     name:t="slotB_14"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1300, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1665,7 +1665,7 @@ units{
   tankModels{
     name:t="slotB_15"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1400, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1699,7 +1699,7 @@ units{
   tankModels{
     name:t="slotB_16"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1500, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1733,7 +1733,7 @@ units{
   tankModels{
     name:t="slotB_17"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1600, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1767,7 +1767,7 @@ units{
   tankModels{
     name:t="slotB_18"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1700, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1801,7 +1801,7 @@ units{
   tankModels{
     name:t="slotB_19"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1800, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1835,7 +1835,7 @@ units{
   tankModels{
     name:t="slotB_20"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [1900, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1869,7 +1869,7 @@ units{
   tankModels{
     name:t="slotB_21"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2000, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1903,7 +1903,7 @@ units{
   tankModels{
     name:t="slotB_22"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2100, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1937,7 +1937,7 @@ units{
   tankModels{
     name:t="slotB_23"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2200, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -1971,7 +1971,7 @@ units{
   tankModels{
     name:t="slotB_24"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2300, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2005,7 +2005,7 @@ units{
   tankModels{
     name:t="slotB_25"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2400, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2039,7 +2039,7 @@ units{
   tankModels{
     name:t="slotB_26"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2500, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2073,7 +2073,7 @@ units{
   tankModels{
     name:t="slotB_27"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2600, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2107,7 +2107,7 @@ units{
   tankModels{
     name:t="slotB_28"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2700, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2141,7 +2141,7 @@ units{
   tankModels{
     name:t="slotB_29"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2800, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2175,7 +2175,7 @@ units{
   tankModels{
     name:t="slotB_30"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [2900, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2209,7 +2209,7 @@ units{
   tankModels{
     name:t="slotB_31"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3000, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
@@ -2243,7 +2243,7 @@ units{
   tankModels{
     name:t="slotB_32"
     tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3100, 100, 2400]]
-    unit_class:t="sample_m60a1"
+    unit_class:t="aaa_dummy"
     objLayer:i=1
     closed_waypoints:b=no
     isShipSpline:b=no
