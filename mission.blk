@@ -3992,12 +3992,24 @@ units{
       active:b=yes
     }
   }
+
+  objectGroups{
+    name:t="sCapA"
+    tm:m=[[0.0436192, 0, 0.999048] [0, 1, 0] [-0.999048, 0, 0.0436192] [-2086, 293.423, -997.448]]
+    unit_class:t="dynaf_prorotype_ally"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
 }
 
 areas{
   zCapA{
     type:t="Cylinder"
-    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [-1900, 0, -800]]
+    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [-1963.09, 0, -800]]
     objLayer:i=0
 
     props{}
@@ -4822,14 +4834,6 @@ areas{
   AF1k{
     type:t="Point"
     tm:m=[[0.154481, 0, 0.987996] [0, 1, 0] [-0.987996, 0, 0.154481] [-11451.4, 268.633, -25629.3]]
-    objLayer:i=0
-
-    props{}
-  }
-
-  area_01{
-    type:t="Box"
-    tm:m=[[-7965.06, 0, 0] [0, 1175.89, 0] [0, 0, -19993.4] [7622.66, 281.275, 10807.5]]
     objLayer:i=0
 
     props{}
