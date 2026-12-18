@@ -1548,7 +1548,7 @@ triggers{
       }
 
       missionMarkAsRespawnPoint{
-        loc_name:t="German Airfield"
+        loc_name:t="Pakistani Airfield"
         spawnEffect:b=no
         radius:r=-1
         target:t="AF2p"
@@ -1590,7 +1590,7 @@ triggers{
       }
 
       missionMarkAsRespawnPoint{
-        loc_name:t="Soviet Airfield"
+        loc_name:t="Indian Airfield"
         spawnEffect:b=no
         radius:r=-1
         target:t="AF1p"
