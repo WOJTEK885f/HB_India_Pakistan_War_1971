@@ -1514,6 +1514,110 @@ triggers{
     else_actions{}
   }
 
+  Lotniska{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ALL"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+    actions{
+      addAirfield{
+        runwayStart:t="AF2p"
+        runwayEnd:t="AF2k"
+        runwayWidth:r=10
+        army:i=2
+        spawnPoint:t="AF2s1"
+        spawnPoint:t="AF2s2"
+        spawnPoint:t="AF2s3"
+        spawnPoint:t="AF2s4"
+        spawnPoint:t="AF2s5"
+        spawnPoint:t="AF2s6"
+        spawnPoint:t="AF2s7"
+        spawnPoint:t="AF2s8"
+        spawnPoint:t="AF2s9"
+        visibleOnHud:b=no
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="German Airfield"
+        spawnEffect:b=no
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=yes
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+        radius:r=-1
+        target:t="AF2p"
+        team:t="B"
+
+        tags{
+          air:b=yes
+        }
+      }
+
+      addAirfield{
+        runwayStart:t="AF1p"
+        runwayEnd:t="AF1k"
+        runwayWidth:r=10
+        army:i=1
+        spawnPoint:t="AF1s1"
+        spawnPoint:t="AF1s2"
+        spawnPoint:t="AF1s3"
+        spawnPoint:t="AF1s4"
+        spawnPoint:t="AF1s5"
+        spawnPoint:t="AF1s6"
+        spawnPoint:t="AF1s7"
+        spawnPoint:t="AF1s8"
+        spawnPoint:t="AF1s9"
+        visibleOnHud:b=no
+      }
+
+      missionMarkAsRespawnPoint{
+        loc_name:t="Soviet Airfield"
+        spawnEffect:b=no
+        isStrictSpawn:b=no
+        resetStrictSpawnIndex:b=no
+        isAirfield:b=yes
+        isUnit:b=no
+        forceCreate:b=no
+        useExisting:b=no
+        ignoreTeamsOnReuse:b=no
+        isIndividual:b=no
+        onlyOnePlayerPerSpawnPoint:b=no
+        removeAreas:b=no
+        replaceAreas:b=no
+        canSpawnOnNeutral:b=no
+        showOnMap:b=yes
+        radius:r=-1
+        target:t="AF1p"
+        team:t="A"
+
+        tags{
+          air:b=yes
+        }
+      }
+    }
+
+    else_actions{}
+  }
+
   Win{
     isCategory:b=yes
     is_enabled:b=yes
@@ -3864,6 +3968,30 @@ units{
       object_marking:i=0
     }
   }
+
+  objectGroups{
+    name:t="sAF2"
+    tm:m=[[-0.993883, 0, -0.110428] [0, 1, 0] [-1.38306e-05, 0, -1] [-12407.3, 79.7704, -7056.53]]
+    unit_class:t="dynaf_canyon_snow_airfield_gumrak"
+    objLayer:i=2
+
+    props{
+      army:i=2
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sAF1"
+    tm:m=[[0.999908, 0, 0.0139617] [0, 1, 0] [0.0965536, 0, 0.995311] [10178.7, 79.7988, 6472.53]]
+    unit_class:t="dynaf_stalingrad_dirt1_ally"
+    objLayer:i=2
+
+    props{
+      army:i=1
+      active:b=yes
+    }
+  }
 }
 
 areas{
@@ -4518,6 +4646,182 @@ areas{
   zSpawnBW{
     type:t="Cylinder"
     tm:m=[[125, 0, 0] [0, 500, 0] [0, 0, 125] [1300, 0, 700]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2p{
+    type:t="Point"
+    tm:m=[[0.993884, 0, 0.110428] [0, 1, 0] [-0.110428, 0, 0.993884] [-13110, 83.7717, -7036.11]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2k{
+    type:t="Point"
+    tm:m=[[0.993884, 0, 0.110428] [0, 1, 0] [-0.110428, 0, 0.993884] [-11944.4, 83.771, -6906.45]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s1{
+    type:t="Sphere"
+    tm:m=[[-16.3741, 0, -11.4843] [0, 20, 0] [11.4843, 0, -16.3741] [-13033.3, 77.6122, -6924.19]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s2{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13059.1, 77.6122, -6928.36]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s3{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13084.7, 77.6122, -6932.45]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s4{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13110.4, 77.6122, -6936.54]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s5{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13028.4, 77.6122, -6973.68]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s6{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13051.5, 77.6122, -6976.8]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s7{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13074.7, 77.6122, -6979.91]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s8{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13097.8, 77.6122, -6982.94]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF2s9{
+    type:t="Sphere"
+    tm:m=[[-16.383, 0, -11.4715] [0, 20, 0] [11.4715, 0, -16.383] [-13121, 77.6122, -6986.06]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s1{
+    type:t="Sphere"
+    tm:m=[[-8.39296, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39296] [10875, 82.5036, 6419.49]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s2{
+    type:t="Sphere"
+    tm:m=[[-8.39296, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39296] [10849, 82.5036, 6418.05]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s3{
+    type:t="Sphere"
+    tm:m=[[-8.39295, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39295] [10823.1, 82.5036, 6416.62]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s4{
+    type:t="Sphere"
+    tm:m=[[-8.39296, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39296] [10797.1, 82.5036, 6415.18]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s5{
+    type:t="Sphere"
+    tm:m=[[-8.39296, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39296] [10874.8, 82.5036, 6369.76]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s6{
+    type:t="Sphere"
+    tm:m=[[-8.39296, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39296] [10851.5, 82.5036, 6369.1]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s7{
+    type:t="Sphere"
+    tm:m=[[-8.39296, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39296] [10828.2, 82.5036, 6368.44]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s8{
+    type:t="Sphere"
+    tm:m=[[-8.39295, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39295] [10804.8, 82.5036, 6367.7]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1s9{
+    type:t="Sphere"
+    tm:m=[[-8.39295, 0, 18.1537] [0, 20, 0] [-18.1537, 0, -8.39295] [10781.5, 82.5036, 6367.03]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1p{
+    type:t="Point"
+    tm:m=[[-0.999903, 0, -0.0139622] [0, 1, 0] [0.0139622, 0, -0.999903] [10906.2, 82.8088, 6481.09]]
+    objLayer:i=0
+
+    props{}
+  }
+
+  AF1k{
+    type:t="Point"
+    tm:m=[[-0.999903, 0, -0.0139622] [0, 1, 0] [0.0139622, 0, -0.999903] [9471.78, 82.8045, 6461.35]]
     objLayer:i=0
 
     props{}
