@@ -4004,12 +4004,108 @@ units{
       active:b=yes
     }
   }
+
+  objectGroups{
+    name:t="sCapB"
+    tm:m=[[-0.107489, 0, -0.994206] [0, 1, 0] [0.994206, 0, -0.107489] [-1526.78, 243.603, -2742.03]]
+    unit_class:t="dynbase_petrol_camp_square"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapC"
+    tm:m=[[-0.107489, 0, -0.994206] [0, 1, 0] [0.994206, 0, -0.107489] [409.045, 230.223, -2387.14]]
+    unit_class:t="dynbase_field_camp_square"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapE"
+    tm:m=[[-0.107489, 0, -0.994206] [0, 1, 0] [0.994206, 0, -0.107489] [2044.01, 214.701, -3767.76]]
+    unit_class:t="dynbase_ammunition_camp_square"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapD"
+    tm:m=[[-0.194491, 0, -0.980904] [0, 1, 0] [0.980904, 0, -0.194491] [2282.51, 214.701, -1929.72]]
+    unit_class:t="dynbase_ammunition_storage_square_large"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapC01"
+    tm:m=[[-0.635163, 0, -0.772378] [0, 1, 0] [0.772378, 0, -0.635163] [-187.161, 108.003, -3431.24]]
+    unit_class:t="dynbase_ammunition_storage_square_large"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapC02"
+    tm:m=[[-0.0120355, 0, -0.999928] [0, 1, 0] [0.999928, 0, -0.0120355] [-574.442, 230.223, -2634.05]]
+    unit_class:t="dynbase_fuel_storage_square"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapC03"
+    tm:m=[[-0.736356, 0, -0.676594] [0, 1, 0] [0.676594, 0, -0.736356] [-163.039, 230.223, -893.895]]
+    unit_class:t="dynbase_hq_camp_square"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
+
+  objectGroups{
+    name:t="sCapC04"
+    tm:m=[[0.712585, 0, 0.701585] [0, 1, 0] [-0.701585, 0, 0.712585] [690.588, 230.223, -4468.44]]
+    unit_class:t="dynbase_small_factory_square"
+    objLayer:i=1
+
+    props{
+      army:i=0
+      active:b=yes
+    }
+  }
 }
 
 areas{
   zCapA{
     type:t="Cylinder"
-    tm:m=[[150, 0, 0] [0, 500, 0] [0, 0, 150] [-1963.09, 0, -800]]
+    tm:m=[[200, 0, 0] [0, 500, 0] [0, 0, 200] [-1963.09, 0, -800]]
     objLayer:i=0
 
     props{}
@@ -4025,7 +4121,7 @@ areas{
 
   zCapD{
     type:t="Cylinder"
-    tm:m=[[100, 0, 0] [0, 500, 0] [0, 0, 100] [2300, 0.00244141, -1900]]
+    tm:m=[[300, 0, 0] [0, 500, 0] [0, 0, 300] [2300, 0.00244141, -1900]]
     objLayer:i=0
 
     props{}
